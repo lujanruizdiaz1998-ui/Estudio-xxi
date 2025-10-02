@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contacto Estudio XXI</title>
+  <style>
+    body { font-family: Arial, sans-serif; display:flex; align-items:center; justify-content:center;
+           min-height:100vh; margin:0; background:#f7f7f7; }
+    .card { background:#fff; padding:20px; border-radius:12px; box-shadow:0 6px 18px rgba(0,0,0,0.08);
+           width:340px; text-align:center; }
+    h1 { margin:0 0 12px; font-size:22px; color:#222; }
+    .btn { display:block; padding:12px 14px; margin:10px 0; border-radius:8px; text-decoration:none;
+          font-weight:600; border:1px solid #ddd; color:#111; transition:0.2s; }
+    .btn:hover { background:#f0f0f0; }
+    .small { font-size:13px; color:#666; margin-top:12px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>📌 Estudio XXI</h1>
+
+    <!-- WhatsApp -->
+    <a class="btn" href="https://wa.me/595986644897?text=Hola%2C%20quiero%20más%20información" target="_blank">
+      💬 WhatsApp
+    </a>
+
+    <!-- Instagram -->
+    <a class="btn" href="https://www.instagram.com/estudioxxisa?igsh=dXZmbWlwZXM5cjB4" target="_blank">
+      📷 Instagram
+    </a>
+
+    <!-- Ubicación -->
+    <a class="btn" href="https://maps.app.goo.gl/GzLWXoEQZoRUpmQZA?g_st=aw" target="_blank">
+      📍 Ubicación en Google Maps
+    </a>
+
+    <!-- Llamadas fijas -->
+    <a class="btn" href="tel:+59521608396" target="_blank">
+      📞 Llamar: (021) 608 396
+    </a>
+    <a class="btn" href="tel:+59521661041" target="_blank">
+      📞 Llamar: (021) 661 041
+    </a>
+
+    <!-- Llamada celular -->
+    <a class="btn" href="tel:+595984264181" target="_blank">
+      📱 Celular: (0984) 264 181
+    </a>
+
+    <!-- Página web -->
+    <a class="btn" href="https://www.estudioxxi.com.py/" target="_blank">
+      🌐 www.estudioxxi.com.py
+    </a>
+
+    <div class="small">Escaneá este QR para acceder a todos los contactos de Estudio XXI.</div>
+  </div>
+</body>
+</html>
